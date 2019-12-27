@@ -1,7 +1,7 @@
 _This page contains progress updates & tasks._
 
 Boris 27/12 11:00
--**Progress**
+- **Progress**
 - Finished: `Parser`, `DefineVarCommand`
 - Created&Implemented `PrintCommand` 
 - Created&Implemented `Singleton` class. We can store any data as a member there and call it anywhere we'd like.
