@@ -2,6 +2,14 @@ _This page contains progress updates & tasks._
 
 Boris 27/12 11:00
 - **Progress**
+- Added comments on my classes
+- Added README file
+- **Tasks**
+- Test IfCommand
+- Check situation when sim path defined after the variable was declared.
+
+Boris 27/12 11:00
+- **Progress**
 - Finished: `Parser`, `DefineVarCommand`
 - Created&Implemented `PrintCommand` 
 - Created&Implemented `Singleton` class. We can store any data as a member there and call it anywhere we'd like.
