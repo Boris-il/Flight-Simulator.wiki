@@ -1,6 +1,6 @@
 _This page contains progress updates & tasks._
 
-Boris 27/12 11:00
+Boris 31/12 14:00
 - **Progress**
 - Added comments on my classes
 - Added README file
